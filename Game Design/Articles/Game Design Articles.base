@@ -1,0 +1,12 @@
+views:
+  - type: cards
+    name: cards base
+    filters:
+      and:
+        - file.hasTag("article")
+        - '!file.hasTag("template")'
+    order:
+      - file.name
+    image: note.cover
+    cardSize: 290
+    imageAspectRatio: 1.4

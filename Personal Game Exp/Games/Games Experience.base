@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.hasTag("pux")
+views:
+  - type: cards
+    name: PUX_view
+    filters:
+      and:
+        - '!file.hasTag("template")'
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 270
+    image: note.cover
+    imageFit: ""
+    imageAspectRatio: 1.35

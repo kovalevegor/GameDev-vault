@@ -1,0 +1,14 @@
+{
+  "cssTheme": "Black",
+  "theme": "obsidian",
+  "showRibbon": true,
+  "nativeMenus": false,
+  "interfaceFontFamily": "Segoe UI",
+  "textFontFamily": "Segoe UI Variable Display",
+  "monospaceFontFamily": "Ubuntu Mono",
+  "baseFontSize": 19,
+  "accentColor": "#878787",
+  "baseFontSizeAction": true,
+  "showViewHeader": true,
+  "enabledCssSnippets": []
+}

@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "2fd9614654c858c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5cf1a2e788a0a89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "643a41b1e8c2e4a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Narratology/Диалог/Диалог. Искусство слова для писателей, сценаристов и драматургов.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Диалог. Искусство слова для писателей, сценаристов и драматургов"
+            }
+          },
+          {
+            "id": "f18e97624c0b6fb9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Narratology/Диалог/Как писать живой диалог.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Как писать живой диалог"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cbd45e7cf4f58c08",
+    "type": "split",
+    "children": [
+      {
+        "id": "1fd1c2ebc79a7b14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dfced69a6d84432c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "92d46cd20902e5c8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "87725dfeede61cec",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 324.5
+  },
+  "right": {
+    "id": "d7f9c94bd0887645",
+    "type": "split",
+    "children": [
+      {
+        "id": "712f8e521bf40622",
+        "type": "tabs",
+        "dimension": 65.40697674418605,
+        "children": [
+          {
+            "id": "58ef8b2f79decc47",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "remote-vault/Tasks Board/Task Board.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Task Board"
+            }
+          },
+          {
+            "id": "16a3b67a593785a2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "remote-vault/Gameplay/Key mechanic.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Key mechanic"
+            }
+          },
+          {
+            "id": "122aa8615b6b9a14",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "57018b2eff8b5340",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          },
+          {
+            "id": "4e73df8d373149b0",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "4af2e60f134e830f",
+        "type": "tabs",
+        "dimension": 34.593023255813954,
+        "children": [
+          {
+            "id": "6f1733f0de591345",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 291.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Граф": false,
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "markdown-importer:Импорт Markdown-файлов": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false,
+      "obsidian-kanban:Создать новую доску": false,
+      "templater-obsidian:Templater": false,
+      "markwhen:Create new Markwhen file": false
+    }
+  },
+  "active": "643a41b1e8c2e4a9",
+  "lastOpenFiles": [
+    "Narratology/Диалог/Как писать живой диалог.md",
+    "Narratology/Диалог/Диалог. Искусство слова для писателей, сценаристов и драматургов.md",
+    "HSE/Полезные ссылки.md",
+    "BUILDING BLOCKS OF TABLETOP GAME DESIGN.md",
+    "Narratology/Нарратология/Нелинейные повествования/Future Narratives Кристофа Боде и Райнера Дитриха.md",
+    "Narratology/Диалог",
+    "Narratology/Сценаристика/Без названия",
+    "Narratology/Нарратология/Нелинейные повествования/Нелинейные повествования.md",
+    "Narratology/Нарратология/Нелинейные повествования/Film Futures Дэвида Бордуэлла.md",
+    "Narratology/Нарратология/Герман Мелвилл. «Писец Бартлби» (1853).md",
+    "Narratology/Нарратология/Альтернативные повествования",
+    "Narratology/Нарратология/Без названия.md",
+    "Narratology/Нарратология/Нелинейные повествования",
+    "HSE/Сеттинг главная.pdf",
+    "Narratology/Сеттинг/Сеттинг.md",
+    "Narratology/Книги/Понимание комикса - Scott MakKlaud - Understanding Comics.pdf",
+    "HSE/3-3 Сеттинг 2.pdf",
+    "Narratology/Сеттинг/World Builder's Periodic table.png",
+    "Narratology/Сеттинг/Подходы/Законы мира.md",
+    "HSE/3-03 Сеттинг 2.pdf",
+    "Narratology/Сеттинг/Подходы/Методические ходы 3.0.md",
+    "Projects/Текстовая новелла/Требования.md",
+    "Narratology/Нарратология/Альтернативные повествования/Теневые истории (H. Porter Abbott).md",
+    "Narratology/Нарратология/Денаррация.md",
+    "Projects/Текстовая новелла/Сеттинг.md",
+    "Projects/Текстовая новелла/Мы хороним в облаках.md",
+    "_pasted_images/Pasted image 20260216235643.png",
+    "Personal Game Exp/Games/Games Experience.base",
+    "Personal Game Exp/Games/Baldur's Gate III.md",
+    "Personal Game Exp/Games",
+    "Drawings/The ratio of compression to complexity in the representation of events.md",
+    "Drawings/Эпохи нарратологии.md",
+    "_pasted_images/arcanum.png",
+    "_pasted_images/castlefalkenstein.png",
+    "_pasted_images/darksun.png",
+    "_pasted_images/dragonlance.png",
+    "_pasted_images/eberron.png",
+    "_pasted_images/gameofthrones.png",
+    "_pasted_images/glorantha.png",
+    "_pasted_images/mistborn.png",
+    "Техническое задание.md",
+    "Narratology/Нарратология/Альтернативные повествования/Виртуальные миры. Встроенные ментальные нарративы Ryan.md",
+    "Projects/Визуальные исследования/Вечный Образ Юлия Цезаря/Вечный образ Юлия Цезаря.md",
+    "Narratology/Нарратология/Структура повествования Барта.md",
+    "Narratology/Нарратология/Базовые понятия.md",
+    "Narratology/Нарратология/Герман Мелвилл. Писец Бартлби.md",
+    "Без названия.canvas",
+    "remote-vault/Untitled.canvas",
+    "remote-vault/Tasks Board/Без названия.canvas",
+    "Knowledge Den/Без названия.canvas"
+  ]
+}
