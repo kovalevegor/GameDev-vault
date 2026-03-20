@@ -47,7 +47,6 @@
   "Books/GameDev": "RaDragon",
   "Unreal Engine C++": "BoBxCode",
   "Git prompts.md": "LiGithub",
-  "Personal Game Exp": "BoBxsSave",
   "Game Design/Articles": "LiNotebookText",
   "remote-vault/Tasks Board": {
     "iconName": "BoBxTask",
@@ -65,5 +64,6 @@
   "remote-vault/Books/Books.base": "LiDatabase",
   "remote-vault/Movies/Movies.base": "LiDatabase",
   "Technical Documentation/Git": "LiGithub",
-  "Dragons's Den": "RaDragon"
+  "Dragons's Den": "RaDragon",
+  "Personal Exp": "BoBxsSave"
 }

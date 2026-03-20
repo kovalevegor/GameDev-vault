@@ -1,0 +1,14 @@
+views:
+  - type: cards
+    name: gallery
+    filters:
+      and:
+        - file.hasTag("kino")
+    order:
+      - file.name
+      - director
+      - author
+      - year
+    image: note.cover
+    imageAspectRatio: 1.5
+    cardSize: 250

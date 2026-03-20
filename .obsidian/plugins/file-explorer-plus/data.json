@@ -43,7 +43,7 @@
         "name": "",
         "active": true,
         "type": "FILES",
-        "pattern": "Personal Game Exp/Games/Games Experience.base",
+        "pattern": "Personal Exp/Игры/Games Experience.base",
         "patternType": "STRICT"
       },
       {
@@ -121,6 +121,13 @@
         "active": true,
         "type": "FILES",
         "pattern": "Tasks Board/Task Board.md",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "",
+        "active": true,
+        "type": "FILES",
+        "pattern": "Personal Exp/Кино/KINO.base",
         "patternType": "STRICT"
       }
     ],

@@ -10,12 +10,14 @@
     "highTextContrast": true
   },
   "knownTags": {
+    "anime": 1,
     "article": 1,
     "book": 82,
     "cpp": 83,
     "excalidraw": 19,
     "game": 84,
     "gamedesign": 85,
+    "kino": 86,
     "pux": 86,
     "template": 25,
     "ue": 87
